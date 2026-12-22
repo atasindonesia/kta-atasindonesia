@@ -1,9 +1,10 @@
 // Ganti nama cache ini sesuai nama aplikasimu (bebas)
-const CACHE_NAME = 'app-sapa-kta-auto'; 
+const CACHE_NAME = 'app-sapa-kta-redirect-v2';
 const urlsToCache = [
   './',
   './index.html',
   './logo-kta.png',
+  './security.js',
   './manifest.json'
 ];
 
